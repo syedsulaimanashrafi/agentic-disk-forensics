@@ -1,6 +1,6 @@
 # Agentic Automation of Disk Image Forensics
 
-**MSc Thesis · Cybersecurity Engineering · Politecnico di Torino**
+**MSc Thesis · Cybersecurity Engineering · Politecnico di Torino**<br>
 Supervisor: Prof. Andrea Atzeni
 
 > 🚧 **Status:** thesis in progress. Source code will be published here after the thesis is submitted.
